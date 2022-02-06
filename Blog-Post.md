@@ -32,7 +32,8 @@ But, a running prototype is more than a fancy cluster of weights and parameters 
 
 ![Web development UML components diagram](https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/web_app_uml_components.png?raw=true)
 
-Web development UML components diagram
+**Web development UML components diagram**
+
 
 The WD team was composed by Gianna and Valerii,  respectively front end and back end. The two have had great pleasure in working together, with Valerii's energy and Gianna’s proactive nature. We have always consulted each other before any big code related decision, through endless conversations on Git and slack. We set up the Node.js backend and frontend with express server and server-side embedded javascript templates (ejs).
 
