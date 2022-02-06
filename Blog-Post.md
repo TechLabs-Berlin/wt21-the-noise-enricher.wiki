@@ -15,7 +15,7 @@ For the classification task, we built a deep CNN (convolutional neural network) 
 The table above shows the categorization results of our network for three different interprets and genres. Emma Ruth Rundle’s “[Return](https://emmaruthrundle.bandcamp.com/track/return)” a mix of classical, jazz, and blues (38, 31, 12 percent respectively), Rahu’s “[Ordeal Of X](https://omramrahavenamah.bandcamp.com/track/ordeal-of-x)” is definitely metal (80 percent), and The Midnight Ghost Train’s “[Spacefaze](https://themidnightghosttrain.bandcamp.com/track/spacefaze)” seems to be solid mix of rock, country and jazz with a pinch of metal. Feel free to click on the links to verify this. We think the network did a sound job of work.
 
   <img
-  align="right"
+  align="left"
   src="https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/spectrograms_comparison.jpg?raw=true"
   alt="Spectrograms comparison"
   height="700">
@@ -53,7 +53,7 @@ Another possible next step is to set up several separate flask servers with diff
 The work of UX-Design started with generating ideas and creating first prototypes of wireframes for the web app leading to the initial mockup. During this period, the team was in a continuous ideation process.  Next, a potential user research survey was conducted to get first impressions on interested users, their motivation and expectations regarding such an app. The findings did also contributed to the personas.
 
   <img
-  align="left"
+  align="right"
   src="https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/persona-two.png?raw=true"
   alt="This User Persona was made by getting together all user survey findings and conclusions."
   height="500"
