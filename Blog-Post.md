@@ -10,13 +10,13 @@ We used the GTZAN dataset for the training of our networks. The dataset can be o
 
 For the classification task, we built a deep CNN (convolutional neural network) consisting of five convolutional layers with `tanh` activation functions. Each convolutional layer was followed by a maxpooling layer to reduce the dimensions. Two dense layers followed with the linear output layer containing ten features representing the music genres. During training, we varied the architecture and we also tried to run the procedure with complex numbers instead of real numbers, but the network’s performance did not improve significantly. For the training process itself we used [Google Colab](https://colab.research.google.com/) and did run through 300 epochs, but from epoch 250 on, there was no improvement at all. At the end, we reached an accuracy of about 60 percent on the test set.
 
-![CNN.png](https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/CNN.png?raw=true)
+![CNN.png](https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/main/docs/CNN.png?raw=true)
 
 The table above shows the categorization results of our network for three different interprets and genres. Emma Ruth Rundle’s “[Return](https://emmaruthrundle.bandcamp.com/track/return)” a mix of classical, jazz, and blues (38, 31, 12 percent respectively), Rahu’s “[Ordeal Of X](https://omramrahavenamah.bandcamp.com/track/ordeal-of-x)” is definitely metal (80 percent), and The Midnight Ghost Train’s “[Spacefaze](https://themidnightghosttrain.bandcamp.com/track/spacefaze)” seems to be solid mix of rock, country and jazz with a pinch of metal. Feel free to click on the links to verify this. We think the network did a sound job of work.
 
   <img
   align="left"
-  src="https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/spectrograms_comparison.jpg?raw=true"
+  src="https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/main/docs/spectrograms_comparison.jpg?raw=true"
   alt="Spectrograms comparison"
   height="700">
 
@@ -30,7 +30,7 @@ But, a running prototype is more than a fancy cluster of weights and parameters 
 
 ## High-five on Github - Web Development on filling structural holes
 
-![Web development UML components diagram](https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/web_app_uml_components.png?raw=true)
+![Web development UML components diagram](https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/main/docs/web_app_uml_components.png?raw=true)
 
 **Web development UML components diagram**
 
@@ -54,7 +54,7 @@ The work of UX-Design started with generating ideas and creating first prototype
 
   <img
   align="right"
-  src="https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/develop/docs/persona-two.png?raw=true"
+  src="https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/blob/main/docs/persona-two.png?raw=true"
   alt="This User Persona was made by getting together all user survey findings and conclusions."
   height="500"
   title="This User Persona was made by getting together all user survey findings and conclusions.">
