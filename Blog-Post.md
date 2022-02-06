@@ -63,10 +63,11 @@ This User Persona was made by getting together all user survey findings and conc
 
 User survey key findings:
 
-- The majority of people would be willing to use the tool between 10-30 min.
-- Most of the users are looking for unknown transformations.
-- Most potential users sees themselves using the app on a computer.
-- The answers has come from roughly 90% of musicians between 25 and 40 years old.
+- The majority of potential users would be willing to use The Noise Enricher **from 10 to 30 minutes**.
+- Most of them are more interested in “**unknown transformations**” of their instrumental music ideas.
+- Most potential users sees themselves using the app **on a computer**.
+- They might be interested in a **PRO version** with more features.
+- The answers came from roughly 90% of musicians between **25 and 40 years old**.
 
 One of our findings was, that users were rather interested in playing around with the app than in selecting certain sound transformations. However, this did not fit with the progress of the AI team (see above), that rejected the idea of a flexible manipulation of the autoencoder’s latent space and went over to train networks on certain music genres. So, the team was not able to meet this particular user need.
 
