@@ -71,11 +71,21 @@ User survey key findings:
 
 One of our findings was, that users were rather interested in playing around with the app than in selecting certain sound transformations. However, this did not fit with the progress of the AI team (see above), that rejected the idea of a flexible manipulation of the autoencoder’s latent space and went over to train networks on certain music genres. So, the team was not able to meet this particular user need.
 
+More on User Research:
+- The AI team didn't have time to perform the "unknown transformation" feature that we proposed based on the potential users's survey. This was a UX proposition but did not make it to the MVP because they already were doing the genres classification. So that was their priority and it was totally reasonable. But it remained as something that could be implemented in the future.
+- We proposed to include a playground where users could spend more time playing inside The Noise Enricher app.
+- The WD track was indeed able to prioritise the desktop design over the mobile one
+
 After the picture of the Noise Enricher App became more clear, the collaboration with the Web Development Team started and the first draft was realized. However, as we were impressed by the designs of the other techlabs teams presented in the midterm meeting, we thought over the whole design again and built it almost new. We designed a new logo and favicon, defined a color palette with icons and fonts, and developed fancy background animations with the WD team. Especially the animated waveform/ equalizer did lead to a handfull iterations between UX and WD.
 
-As our minimal viable product only provides basic functionality, our work on the sitemap - including PRO version features for example - exceeds the pages visible in the prototype. This PRO version is a wishlist for The Noise Enricher and it consists in a series of features that are not implemented but it would be nice to have in the future. One example of this is the capability of adding mic input as an alternative of uploading a track. So that the user could sing or hum something straight into the app instead of uploading a prerecorded file.
+As our minimal viable product only provides basic functionality, our work on the sitemap - including PRO version features for example - exceeds the pages visible in the prototype. This PRO version is a wishlist for The Noise Enricher and it consists in a series of features that are not implemented but it would be nice to have in the future. One example of this is the capability of adding mic input as an alternative of uploading a track. So that the user could sing or hum something straight into the app instead of uploading a prerecorded file. This feature makes the app more accessible to non-musicians as well!
 
-The UX team didn’t have the time to do proper user testing as we learned on the course. We think it would have been good to facilitate some one-to-one interviews with at least two potential users to observe how they do with the app. To find out what works and what doesn’t. Identify user needs that we might have missed. To then write down conclusions and transform them into clear actions to do to improve the overall User Experience.
+User testing conclusion:
+- Implement the backend part of the mic input feature
+- Polish the responsiveness of the app and fix CSS bugs
+- Support more audio file formats
+- Explain the style transformation a little bit more so users understand what they are doing
+Read more on ux/the-noise-enricher-user-testing.pdf
 
 ## thank you techlabs
 
