@@ -85,7 +85,7 @@ User testing conclusion:
 - Polish the responsiveness of the app and fix CSS bugs
 - Support more audio file formats
 - Explain the style transformation a little bit more so users understand what they are doing
-Read more on ux/the-noise-enricher-user-testing.pdf
+- Read the full user testing document [here](https://github.com/TechLabs-Berlin/wt21-the-noise-enricher/tree/main/ux/the-noise-enricher-user-testing.pdf)
 
 ## thank you techlabs
 
